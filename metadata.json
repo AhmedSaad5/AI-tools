@@ -1,0 +1,5 @@
+{
+  "name": "HairRestorer AI",
+  "description": "An AI-powered tool to naturally complete and enhance hair in portraits using Gemini's advanced image editing capabilities.",
+  "requestFramePermissions": []
+}
